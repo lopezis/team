@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template
+        id="report_saleorder_document"
+        inherit_id="sale.report_saleorder_document"
+    >
+        <xpath expr="//td[@name='td_quantity']/span[@t-field='line.product_uom']" position="replace" />
+        <xpath expr="//td[@name='td_quantity']/span[@t-if='line.product_packaging_id']" position="replace" />
+
+        <xpath expr="//tr[hasclass('is-subtotal')]" position="replace" />
+
+        <xpath expr="//th[@name='th_description']" position="before">
+            <th name="th_stock" class="text-start">Stock</th>
+        </xpath>
+        <xpath expr="//td[@name='td_name']" position="before">
+            <td name="td_stock"><span t-field="line.delivery_time" /></td>
+        </xpath>
+    </template>
+</odoo>
