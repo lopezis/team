@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_base_document_layout_inherit_quote" model="ir.ui.view">
+        <field name="name">base.document.layout.inherit.quote</field>
+        <field name="model">base.document.layout</field>
+        <field name="inherit_id" ref="web.view_base_document_layout"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='company_details']" position="after">
+                <field name="quote_customer_title"
+                       placeholder="Cliente"
+                       options="{'resizable': False}"/>
+                <field name="quote_salesperson_label"
+                       placeholder="Ejecutivo"
+                       options="{'resizable': False}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_saleorder_document_custom" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//t[@t-set='address']/div" position="before">
+            <div>
+                <strong t-out="doc.company_id.quote_customer_title"/>
+            </div>
+        </xpath>
+        <xpath expr="//div[div[@t-field='doc.user_id']]/strong" position="replace">
+            <strong t-out="doc.company_id.quote_salesperson_label"/>
+        </xpath>
+    </template>
+</odoo>

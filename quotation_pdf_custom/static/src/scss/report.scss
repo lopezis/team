@@ -1,0 +1,10 @@
+// Reduce el tamaño del encabezado con el número de cotización/pedido.
+article.o_report_layout_standard h2,
+article.o_report_layout_boxed h2,
+article.o_report_layout_bold h2,
+article.o_report_layout_striped h2,
+article.o_report_layout_folder h2,
+article.o_report_layout_clean h2,
+article.o_report_layout_background h2 {
+    font-size: 1.3rem;
+}
